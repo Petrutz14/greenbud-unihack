@@ -1,0 +1,121 @@
+.login,
+.signup {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 0;
+  min-height: calc(100vh - 80px);
+}
+
+.login-card,
+.signup-card {
+  max-width: 500px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.login-card h2,
+.signup-card h2 {
+  color: var(--primary-green);
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.login-subtitle,
+.signup-subtitle {
+  color: var(--text-light);
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.login-card .input-group,
+.signup-card .input-group {
+  margin-bottom: 1.5rem;
+}
+
+.login-card label,
+.signup-card label {
+  display: block;
+  color: var(--text-dark);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+
+.login-card input,
+.signup-card input {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid var(--light-green);
+  border-radius: 15px;
+  font-size: 1rem;
+  font-family: inherit;
+  transition: all 0.3s ease;
+  background: var(--light-gray);
+}
+
+.login-card input:focus,
+.signup-card input:focus {
+  outline: none;
+  border-color: var(--primary-green);
+  background: white;
+  box-shadow: 0 0 0 3px rgba(45, 134, 89, 0.1);
+}
+
+.login-card input::placeholder,
+.signup-card input::placeholder {
+  color: var(--gray);
+}
+
+.login-card .btn-primary,
+.signup-card .btn-primary {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.1rem;
+  margin-top: 1rem;
+}
+
+.login-switch,
+.signup-switch {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: var(--text-light);
+  font-size: 1rem;
+}
+
+.login-switch a,
+.signup-switch a {
+  color: var(--primary-green);
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.login-switch a:hover,
+.signup-switch a:hover {
+  color: var(--primary-green-dark);
+  text-decoration: underline;
+}
+
+.loading {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-light);
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .login-card h2,
+  .signup-card h2 {
+    font-size: 2rem;
+  }
+  
+  .login,
+  .signup {
+    padding: 1rem;
+  }
+}
